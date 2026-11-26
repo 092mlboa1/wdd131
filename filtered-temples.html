@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore a filtered collection of temples of The Church of Jesus Christ of Latter-day Saints.">
+    <meta name="author" content="Musimbi Joel">
+    <title>Filtered Temple Album | Musimbi Joel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/filtered-temples.css">
+    <link rel="stylesheet" href="styles/filtered-temples-large.css">
+    <script src="scripts/filtered-temples.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-title" href="filtered-temples.html">Temple Album</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="primary-navigation" class="primary-nav" aria-label="Temple album filters" hidden>
+          <a href="#album" data-filter="all" aria-current="page">Home</a>
+          <a href="#album" data-filter="old">Old</a>
+          <a href="#album" data-filter="new">New</a>
+          <a href="#album" data-filter="large">Large</a>
+          <a href="#album" data-filter="small">Small</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="album">
+      <h1>Home</h1>
+      <div class="temple-grid" aria-live="polite"></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="currentyear"></span> Musimbi Joel <span class="footer-divider">•</span> Kampala, Uganda</p>
+      <p>Last modified: <time id="lastModified"></time></p>
+    </footer>
+  </body>
+</html>
