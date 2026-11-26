@@ -90,7 +90,7 @@ const filterNames = {
 function updateFooter() {
   const now = new Date();
   currentYear.textContent = now.getFullYear();
-  lastModified.textContent = document.lastModified;
+  lastModified.textContent = `Last modified: ${document.lastModified}`;
 }
 
 function createTempleCard(temple) {
