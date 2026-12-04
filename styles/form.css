@@ -1,0 +1,261 @@
+:root {
+  --navy: #172a3a;
+  --blue: #2f6690;
+  --cream: #f7f3eb;
+  --white: #ffffff;
+  --gold: #d6a84b;
+  --text: #1e2a35;
+  --border: #bcc7cf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  color: var(--text);
+  background: #eef2f5;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.site-header {
+  padding: 1.25rem 1rem;
+  text-align: center;
+  color: var(--white);
+  background: var(--navy);
+  border-bottom: 5px solid var(--gold);
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(1.55rem, 5vw, 2.1rem);
+}
+
+main {
+  width: min(42rem, calc(100% - 2rem));
+  margin: 1.25rem auto;
+}
+
+.review-form {
+  display: grid;
+  gap: 1.1rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.35rem 1rem rgb(23 42 58 / 10%);
+}
+
+.form-field {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form-field > label,
+legend {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.form-field label span,
+.form-field legend span {
+  color: #5c6975;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.75rem;
+  color: var(--text);
+  background: var(--cream);
+  border: 1px solid #8c9aa5;
+  border-radius: 0.35rem;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.rating-options {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.rating-options input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.rating-options label {
+  display: grid;
+  min-height: 2.75rem;
+  place-items: center;
+  padding: 0.35rem 0.15rem;
+  color: #8b6919;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
+  cursor: pointer;
+  font-size: clamp(0.75rem, 3.5vw, 1.15rem);
+  white-space: nowrap;
+}
+
+.rating-options input:checked + label {
+  color: var(--white);
+  background: var(--blue);
+  border-color: var(--navy);
+}
+
+.rating-options input:focus-visible + label,
+.feature-options input:focus-visible + label,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #f2b544;
+  outline-offset: 2px;
+}
+
+.feature-options {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.feature-options div {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.feature-options input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--blue);
+}
+
+.feature-options label {
+  cursor: pointer;
+}
+
+.submit-button {
+  justify-self: start;
+  min-width: 9rem;
+  min-height: 2.75rem;
+  padding: 0.7rem 1.25rem;
+  color: var(--white);
+  background: var(--blue);
+  border: 0;
+  border-radius: 0.35rem;
+  font: inherit;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: var(--navy);
+}
+
+.confirmation-main {
+  display: grid;
+  place-items: center;
+}
+
+.confirmation-card {
+  width: 100%;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  text-align: center;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.35rem 1rem rgb(23 42 58 / 10%);
+}
+
+.confirmation-mark {
+  width: 4rem;
+  height: 4rem;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 1rem;
+  color: var(--white);
+  background: var(--blue);
+  border-radius: 50%;
+  font-size: 2.25rem;
+}
+
+.confirmation-card h2 {
+  margin-bottom: 0.5rem;
+  color: var(--navy);
+}
+
+.review-count {
+  margin: 1.5rem 0;
+  font-size: 1.1rem;
+}
+
+.confirmation-link {
+  display: inline-block;
+  justify-self: center;
+}
+
+.site-footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--white);
+  background: var(--navy);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+.footer-divider {
+  margin: 0 0.35rem;
+  color: var(--gold);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (min-width: 42rem) {
+  main {
+    margin: 2rem auto;
+  }
+
+  .feature-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .review-form {
+    gap: 1.35rem;
+  }
+
+  .submit-button {
+    justify-self: end;
+  }
+}

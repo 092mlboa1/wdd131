@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Confirmation for a submitted product review.">
+    <meta name="author" content="Musimbi Joel">
+    <title>Review Submitted | Musimbi Joel</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/review.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Thank You!</h1>
+    </header>
+
+    <main class="confirmation-main">
+      <section class="confirmation-card" aria-labelledby="confirmation-heading">
+        <div class="confirmation-mark" aria-hidden="true">✓</div>
+        <h2 id="confirmation-heading">Your review was submitted</h2>
+        <p>We appreciate your feedback.</p>
+        <p class="review-count">Reviews completed: <strong id="reviewCount">0</strong></p>
+        <a class="submit-button confirmation-link" href="form.html">Submit another review</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="currentyear"></span> Musimbi Joel <span class="footer-divider">•</span> Kampala, Uganda</p>
+      <p id="lastModified"></p>
+    </footer>
+  </body>
+</html>
