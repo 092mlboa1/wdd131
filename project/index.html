@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Plan a thoughtful visit to Kampala, Uganda. Discover local landmarks, culture, markets, and practical visitor tips.">
+    <meta name="author" content="Musimbi Joel">
+    <meta name="theme-color" content="#174c3c">
+    <title>Kampala Uncovered | Start exploring</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Kampala Uncovered home">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span>Kampala <span class="brand-accent">Uncovered</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="plan.html">Plan your visit</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <picture class="hero-picture">
+          <source media="(max-width: 42rem)" srcset="../images/kampala-mobile.webp" type="image/webp">
+          <img src="../images/kampala-wide.webp" alt="A view of Kampala and its surrounding landscape" width="1600" height="900" fetchpriority="high">
+        </picture>
+        <div class="hero-content">
+          <p class="eyebrow">A local guide to Uganda’s capital</p>
+          <h1 id="hero-title">Find your Kampala.</h1>
+          <p>From hilltop landmarks to lively markets, discover the places and stories that make the city memorable.</p>
+          <a class="button button-gold" href="explore.html">Explore the city</a>
+        </div>
+        <p class="image-credit">Hero photographs: credits in <a href="references.html">References</a>.</p>
+      </section>
+
+      <section class="content-section welcome-section" aria-labelledby="welcome-title">
+        <div class="section-heading">
+          <p class="eyebrow">Start with what interests you</p>
+          <h2 id="welcome-title">A city of many stories</h2>
+          <p>Kampala rewards curiosity. Use this guide to choose a few places that suit your day, then leave room to discover the city along the way.</p>
+        </div>
+        <div class="interest-grid">
+          <article class="interest-card">
+            <span class="interest-icon" aria-hidden="true">01</span>
+            <h3>History &amp; heritage</h3>
+            <p>Learn about the Buganda Kingdom, visit historic sites, and see how the past lives on in the city.</p>
+            <a class="text-link" href="explore.html?category=History">See heritage places <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="interest-card">
+            <span class="interest-icon" aria-hidden="true">02</span>
+            <h3>Culture &amp; creativity</h3>
+            <p>Explore museums, gardens, and performing arts that share stories from Uganda and its people.</p>
+            <a class="text-link" href="explore.html?category=Culture">Find cultural experiences <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="interest-card">
+            <span class="interest-icon" aria-hidden="true">03</span>
+            <h3>Everyday Kampala</h3>
+            <p>Take in the energy of a local market and experience the city at its lively, everyday pace.</p>
+            <a class="text-link" href="explore.html?category=Markets">Explore local life <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="visit-banner" aria-labelledby="visit-title">
+        <div>
+          <p class="eyebrow">Make it your own</p>
+          <h2 id="visit-title">Build a visit that fits your day.</h2>
+          <p>Choose your interests and keep a simple list of places to explore on this device.</p>
+        </div>
+        <a class="button button-light" href="plan.html">Plan your visit</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-brand" href="index.html">Kampala Uncovered</a>
+        <p>An independent visitor guide to Kampala, Uganda.</p>
+        <nav class="footer-nav" aria-label="Additional links">
+          <a href="references.html">References</a>
+          <a href="siteplan.html">Website plan</a>
+        </nav>
+        <p class="copyright">© <span id="current-year"></span> Musimbi Joel · WDD 131</p>
+      </div>
+    </footer>
+  </body>
+</html>

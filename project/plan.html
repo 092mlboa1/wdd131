@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Create a simple Kampala visit shortlist and find practical tips for getting around the city.">
+    <meta name="author" content="Musimbi Joel">
+    <meta name="theme-color" content="#174c3c">
+    <title>Plan your visit | Kampala Uncovered</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Kampala Uncovered home">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span>Kampala <span class="brand-accent">Uncovered</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="plan.html" aria-current="page">Plan your visit</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro" aria-labelledby="page-title">
+        <p class="eyebrow">A little preparation goes a long way</p>
+        <h1 id="page-title">Plan your Kampala visit</h1>
+        <p>Start with a few practical reminders, then save the experiences you want to make time for.</p>
+      </section>
+
+      <div class="planning-layout">
+        <section class="planning-card" aria-labelledby="tips-title">
+          <p class="eyebrow">Before you head out</p>
+          <h2 id="tips-title">Useful things to keep in mind</h2>
+          <ul class="tips-list">
+            <li><strong>Allow time for traffic.</strong> Travel times can vary, so avoid packing too many distant stops into one day.</li>
+            <li><strong>Confirm details directly.</strong> Opening hours, entry requirements, and tour availability may change; check with each venue before setting out.</li>
+            <li><strong>Dress with care at sacred sites.</strong> Follow posted guidance and ask before taking photographs, especially where people are worshipping.</li>
+            <li><strong>Use local advice.</strong> Ask your accommodation or a trusted local guide about current transport options and neighborhood-specific guidance.</li>
+            <li><strong>Carry essentials.</strong> Keep water, sun protection, and a charged phone with you during a day of exploring.</li>
+          </ul>
+          <p class="notice">This guide is for general trip inspiration, not real-time travel or safety advice. Check current local guidance before your visit.</p>
+        </section>
+
+        <section class="planning-card form-card" aria-labelledby="form-title">
+          <p class="eyebrow">Saved on this device</p>
+          <h2 id="form-title">Build your visit starter</h2>
+          <p>Choose what interests you and save a few planning notes. Your choices stay in this browser and are not sent to a server.</p>
+          <form id="visit-form">
+            <fieldset>
+              <legend>What would you like to experience?</legend>
+              <label class="check-option"><input type="checkbox" name="interest" value="History"> History and heritage</label>
+              <label class="check-option"><input type="checkbox" name="interest" value="Culture"> Culture and museums</label>
+              <label class="check-option"><input type="checkbox" name="interest" value="Worship"> Places of worship</label>
+              <label class="check-option"><input type="checkbox" name="interest" value="Markets"> Markets and local life</label>
+            </fieldset>
+            <label for="visit-length">How much time do you have?
+              <select id="visit-length" name="visitLength" required>
+                <option value="">Choose a time</option>
+                <option value="A few hours">A few hours</option>
+                <option value="One day">One day</option>
+                <option value="Several days">Several days</option>
+              </select>
+            </label>
+            <label for="visit-notes">Planning notes <span class="optional">(optional)</span>
+              <textarea id="visit-notes" name="notes" rows="4" maxlength="300" placeholder="Anything you want to remember?"></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Save my visit starter</button>
+            <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          </form>
+          <div id="saved-plan" class="saved-plan" aria-live="polite"></div>
+          <button id="clear-plan" class="text-button" type="button" hidden>Clear saved visit notes</button>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-brand" href="index.html">Kampala Uncovered</a>
+        <p>An independent visitor guide to Kampala, Uganda.</p>
+        <nav class="footer-nav" aria-label="Additional links">
+          <a href="references.html">References</a>
+          <a href="siteplan.html">Website plan</a>
+        </nav>
+        <p class="copyright">© <span id="current-year"></span> Musimbi Joel · WDD 131</p>
+      </div>
+    </footer>
+  </body>
+</html>
